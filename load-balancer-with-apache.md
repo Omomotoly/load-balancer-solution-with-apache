@@ -44,9 +44,9 @@ Deploy and configure an Apache Load Balancer for Tooling Website solution on a s
 
 Ensure that the following servers are installedd and configure already.
 
-   * Two RHEL9 Web Servers
-   * One MySQL DB Server (based on Ubuntu 26.04)
-   * One RHEL9 NFS Server
+   * Two RHEL8 Web Servers
+   * One MySQL DB Server (based on Ubuntu 24.04)
+   * One RHEL8 NFS Server
 
 ## Step 1 - Configure Apache As A Load Balancer
 
